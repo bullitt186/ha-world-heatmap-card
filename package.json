@@ -32,12 +32,12 @@
     "@stryker-mutator/core": "10.1.1",
     "@stryker-mutator/vitest-runner": "10.1.1",
     "@types/node": "^26.6.6",
-    "@vitest/coverage-v8": "5.1.0",
+    "@vitest/coverage-v8": "5.1.1",
     "oxlint": "1.95.0",
     "prettier": "3.10.1",
     "typescript": "^7.0.2",
     "vite": "^8.3.8",
-    "vitest": "5.1.0"
+    "vitest": "5.1.1"
   },
   "overrides": {
     "minimatch": "^11.0.1",
