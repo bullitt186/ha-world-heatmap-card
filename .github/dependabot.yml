@@ -14,3 +14,8 @@ updates:
       interval: weekly
     cooldown:
       default-days: 7
+    groups:
+      vitest:   # @vitest/* pins vitest as an exact peer, so they must move together
+        patterns:
+          - vitest
+          - "@vitest/*"
