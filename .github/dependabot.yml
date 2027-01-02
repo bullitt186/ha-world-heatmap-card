@@ -19,3 +19,6 @@ updates:
         patterns:
           - vitest
           - "@vitest/*"
+      stryker:   # the vitest runner pins core as an exact peer
+        patterns:
+          - "@stryker-mutator/*"
